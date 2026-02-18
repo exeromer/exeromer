@@ -1,4 +1,4 @@
-# Hi there, I'm Sahid Romero 👋
+# Hi there, I'm Sahid 👋
 
 ### University Technician in Programming (UTN) | Software Developer
 
